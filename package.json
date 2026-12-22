@@ -57,5 +57,8 @@
     "@gesslar/uglier": "^2.4.1",
     "eslint": "^10.11.0",
     "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "@gesslar/toolkit@6.0.4": true
   }
 }
